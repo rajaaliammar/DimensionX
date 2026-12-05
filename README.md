@@ -12,7 +12,7 @@ Traditional 3D asset creation requires intensive manual modeling in software lik
 days per object. This project implements a cutting-edge 2D-to-3D Spatial Asset Pipeline that transforms a single                                                               
 high-resolution 2D image into a clean, fully textured 3D mesh (.glb/.obj) within 10–30 seconds.           
 Hardware Note: This application relies on uploaded images rather than webcam streams, eliminating any local
-camera hardware constraints while maximizing output visual quality.
+camera hardware constraints while maximizing output visual quality.            
 2. System Architecture & Modular Pipeline
 The system is organized into a robust 4-stage processing pipeline:
 Stage 1: Pre-processing & Foreground Isolation
